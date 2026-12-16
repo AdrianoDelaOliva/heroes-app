@@ -1,0 +1,50 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`appRouter > should be configured as expected 1`] = `
+[
+  {
+    "children": [
+      {
+        "element": <HomePage />,
+        "id": "0-0",
+        "index": true,
+      },
+      {
+        "children": undefined,
+        "element": <Heropage />,
+        "id": "0-1",
+        "path": "heroes/:idSlug",
+      },
+      {
+        "children": undefined,
+        "element": <UNDEFINED />,
+        "id": "0-2",
+        "path": "search",
+      },
+    ],
+    "element": <HeroesLayout />,
+    "id": "0",
+    "path": "/",
+  },
+  {
+    "children": [
+      {
+        "element": <AdminPages />,
+        "id": "1-0",
+        "index": true,
+      },
+    ],
+    "element": <AdminLayouts />,
+    "id": "1",
+    "path": "/admin",
+  },
+  {
+    "children": undefined,
+    "element": <Navigate
+      to="/"
+    />,
+    "id": "2",
+    "path": "*",
+  },
+]
+`;

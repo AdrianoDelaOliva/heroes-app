@@ -34,7 +34,7 @@ export default function HomePage() {
         
         {/* Tabs */}
         <Tabs value={selectedTab} className="mb-8">
-          <TabsList className="grid w-full grid-cols-4">
+          <TabsList className="grid w-full grid-cols-2 md:grid-cols-4 gap-1 group-data-horizontal/tabs:h-auto">
             <TabsTrigger value="all" className="cursor-pointer flex items-center gap-2"
             onClick={() => setTab('all')}
             >Personajes ({summary?.totalHeroes})</TabsTrigger>

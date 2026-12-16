@@ -37,7 +37,7 @@ export default function HomePage() {
           <TabsList className="grid w-full grid-cols-4">
             <TabsTrigger value="all" className="cursor-pointer flex items-center gap-2"
             onClick={() => setTab('all')}
-            >Todos los personajes ({summary?.totalHeroes})</TabsTrigger>
+            >Personajes ({summary?.totalHeroes})</TabsTrigger>
             <TabsTrigger value="favorites" className="cursor-pointer flex items-center gap-2" disabled={favorites.length === 0}
             onClick={() => setTab('favorites')}
             >
